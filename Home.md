@@ -3,9 +3,9 @@ Welcome to the Software-engr-and-design-project wiki!
 # Team Members
 Yulei Fu  
 Jason Hahn  
-Yang Hong
-Xiaoying Xia
-Yicheng Zhu
+Yang Hong  
+Xiaoying Xia  
+Yicheng Zhu  
 
 # Sprint Velocity
 
