@@ -8,7 +8,8 @@ Xiaoying Xia
 Yicheng Zhu  
 
 # Sprint Velocity
-
+15 Working Units per week, with 3 units per member
+Circle: 1 week
 
 # Collaboration Tools Used
 Discord and GitHub boards
