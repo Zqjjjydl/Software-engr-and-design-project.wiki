@@ -18,3 +18,4 @@ Discord and GitHub boards
 Python, React.js, MongoDB, PyTest, Heruko Cloud Deploy
 
 # High Level Sketch
+![](file:///C:/Users/74158/Desktop/sketch.pdf)
